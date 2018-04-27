@@ -23,3 +23,5 @@ Or have a single script mapping to the single step in test ?
 Add Page Object Model and map the methods to test cases. Let the manual test pick the method it needs to run.
 
 Leave the common test data to configuration and do not hard code for a single step.
+
+DataDriven test should have its data attached to it in the JIRA/ALM or a reference from an excel or Xml which is on a shared location.
