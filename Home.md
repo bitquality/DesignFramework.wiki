@@ -1,4 +1,4 @@
-Welcome to the DesignFramework wiki!
+**Welcome to the DesignFramework wiki!**
 
 Design a framework that supports Web(Selenium) and Mobile(Appium) for playback.
 
