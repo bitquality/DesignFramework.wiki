@@ -8,7 +8,7 @@ Test Data Generation: Use APIs and simulate the test data
 
 Test Scripts: Should support parallel execution
 
-Test Cases: JIRA/ALM
+Test Cases: JIRA/ALM two popular test management tools
 
 Test Results: Again same source JIRA/ALM
 
