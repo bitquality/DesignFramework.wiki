@@ -16,3 +16,5 @@ Test Results: Again same source JIRA/ALM
 
 The biggest problem is to map the test scripts to JIRA/ALM tests.
 
+Have a single script mapping to the test ?
+Or have a single script mapping to the single step in test ?
