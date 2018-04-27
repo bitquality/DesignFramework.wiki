@@ -16,6 +16,3 @@ Test Results: Again same source JIRA/ALM
 
 The biggest problem is to map the test scripts to JIRA/ALM tests.
 
-
-
-A 
