@@ -24,4 +24,4 @@ Add Page Object Model and map the methods to test cases. Let the manual test pic
 
 Leave the common test data to configuration and do not hard code for a single step.
 
-DataDriven test should have its data attached to it in the JIRA/ALM or a reference from an excel or Xml which is on a shared location.
+DataDriven test should have its data attached to it in the JIRA/ALM or a reference from an excel or Xml which is on a shared location. Have the test case number or login user or both of them to find the mapping between data and test case.
