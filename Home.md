@@ -1,6 +1,6 @@
 Welcome to the DesignFramework wiki!
 
-It should support Web(Selenium) and Mobile(Appium) for playback.
+Design a framework that supports Web(Selenium) and Mobile(Appium) for playback.
 
 Test Data : Excel/XML/JSON/DataBase
 
