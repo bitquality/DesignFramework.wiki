@@ -22,4 +22,4 @@ Or have a single script mapping to the single step in test ?
 
 Add Page Object Model and map the methods to test cases. Let the manual test pick the method it needs to run.
 
-Leave the common test data to configuration and do not hardcode for a single step.
+Leave the common test data to configuration and do not hard code for a single step.
